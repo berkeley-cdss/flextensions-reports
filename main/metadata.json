@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "commit": "7ccd3946e7741da224278d9dbef7b099fd0ebaf6",
+  "browser": {
+    "name": "chrome",
+    "version": "159.0.8154.58"
+  },
+  "viewport": {
+    "width": 1400,
+    "height": 1400
+  },
+  "snapshots": {
+    "accessibility-with-dark-theme-assignments-page-should-be-accessible-for-student": {
+      "name": "Accessibility with dark theme Assignments page should be accessible for student",
+      "file": "accessibility-with-dark-theme-assignments-page-should-be-accessible-for-student.png",
+      "sha256": "0e778c61177bb0dcda36eba3f1b7d3605b05ceca05005e9d4722e7f12705ec46",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-dark-theme-assignments-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with dark theme Assignments page should be accessible for teacher",
+      "file": "accessibility-with-dark-theme-assignments-page-should-be-accessible-for-teacher.png",
+      "sha256": "cdf4242e280642eb1d42f3ccce68748e8e7529f4509973a6f18b1119358bed72",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-dark-theme-course-details-page-should-be-accessible-for-student": {
+      "name": "Accessibility with dark theme Course details page should be accessible for student",
+      "file": "accessibility-with-dark-theme-course-details-page-should-be-accessible-for-student.png",
+      "sha256": "0e778c61177bb0dcda36eba3f1b7d3605b05ceca05005e9d4722e7f12705ec46",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-dark-theme-course-details-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with dark theme Course details page should be accessible for teacher",
+      "file": "accessibility-with-dark-theme-course-details-page-should-be-accessible-for-teacher.png",
+      "sha256": "cdf4242e280642eb1d42f3ccce68748e8e7529f4509973a6f18b1119358bed72",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-dark-theme-course-email-settings-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with dark theme Course Email settings page should be accessible for teacher",
+      "file": "accessibility-with-dark-theme-course-email-settings-page-should-be-accessible-for-teacher.png",
+      "sha256": "b320565a78d42b795254ffae40f9670a21bbbed5229fe4d7068b0b6085ee178d",
+      "width": 1385,
+      "height": 1505
+    },
+    "accessibility-with-dark-theme-course-enrollments-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with dark theme Course enrollments page should be accessible for teacher",
+      "file": "accessibility-with-dark-theme-course-enrollments-page-should-be-accessible-for-teacher.png",
+      "sha256": "db17444eec5287f201d082a21926688d1b1be880f7efa887568ca3bca67f8900",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-dark-theme-course-settings-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with dark theme Course settings page should be accessible for teacher",
+      "file": "accessibility-with-dark-theme-course-settings-page-should-be-accessible-for-teacher.png",
+      "sha256": "b320565a78d42b795254ffae40f9670a21bbbed5229fe4d7068b0b6085ee178d",
+      "width": 1385,
+      "height": 1505
+    },
+    "accessibility-with-dark-theme-courses-page-should-be-accessible-for-student": {
+      "name": "Accessibility with dark theme Courses page should be accessible for student",
+      "file": "accessibility-with-dark-theme-courses-page-should-be-accessible-for-student.png",
+      "sha256": "e70e986049f0b899f8c03461ab73a0cf88115f5d75c889f9bae6ed86b323cf62",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-dark-theme-courses-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with dark theme Courses page should be accessible for teacher",
+      "file": "accessibility-with-dark-theme-courses-page-should-be-accessible-for-teacher.png",
+      "sha256": "472510cb22d6efe25efb77ffbba064538bf396b727e2237b6aedc4595d0a5081",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-dark-theme-edit-extension-request-page-should-be-accessible-for-student": {
+      "name": "Accessibility with dark theme Edit extension request page should be accessible for student",
+      "file": "accessibility-with-dark-theme-edit-extension-request-page-should-be-accessible-for-student.png",
+      "sha256": "ff8aa11cf64387b780f4ca181c79c65ebc6cb1335574d3ff2950859e163997ff",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-dark-theme-edit-form-settings-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with dark theme Edit form settings page should be accessible for teacher",
+      "file": "accessibility-with-dark-theme-edit-form-settings-page-should-be-accessible-for-teacher.png",
+      "sha256": "5b3384af7a45d5eba671a6457f55399dba34cd127e317effdd7795b8bda5cc20",
+      "width": 1385,
+      "height": 1935
+    },
+    "accessibility-with-dark-theme-extension-request-details-page-should-be-accessible-for-student": {
+      "name": "Accessibility with dark theme Extension request details page should be accessible for student",
+      "file": "accessibility-with-dark-theme-extension-request-details-page-should-be-accessible-for-student.png",
+      "sha256": "b87e358f798094a23e1ce07dd76b9c6736cfbbce4f3991078ec67f09051e71b1",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-dark-theme-extension-request-details-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with dark theme Extension request details page should be accessible for teacher",
+      "file": "accessibility-with-dark-theme-extension-request-details-page-should-be-accessible-for-teacher.png",
+      "sha256": "4ad265b0ffd712c2093b0f6d394c8b7c51f9a9c7ee5cd13f9fae88ad1d0466c3",
+      "width": 1385,
+      "height": 1411
+    },
+    "accessibility-with-dark-theme-extension-requests-page-should-be-accessible-for-student": {
+      "name": "Accessibility with dark theme Extension requests page should be accessible for student",
+      "file": "accessibility-with-dark-theme-extension-requests-page-should-be-accessible-for-student.png",
+      "sha256": "0fadd9933d0fdbbf6c9ea0ebc2d5110a71fef44a5c912f85004e12868bea68f4",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-dark-theme-extension-requests-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with dark theme Extension requests page should be accessible for teacher",
+      "file": "accessibility-with-dark-theme-extension-requests-page-should-be-accessible-for-teacher.png",
+      "sha256": "7a7ea5d13777dc2288cd401ae72d1bccf392acd5267925b9441f022c26daef34",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-dark-theme-home-page-should-be-accessible-for-student": {
+      "name": "Accessibility with dark theme Home page should be accessible for student",
+      "file": "accessibility-with-dark-theme-home-page-should-be-accessible-for-student.png",
+      "sha256": "e70e986049f0b899f8c03461ab73a0cf88115f5d75c889f9bae6ed86b323cf62",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-dark-theme-home-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with dark theme Home page should be accessible for teacher",
+      "file": "accessibility-with-dark-theme-home-page-should-be-accessible-for-teacher.png",
+      "sha256": "472510cb22d6efe25efb77ffbba064538bf396b727e2237b6aedc4595d0a5081",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-dark-theme-new-course-page-should-be-accessible-for-student": {
+      "name": "Accessibility with dark theme New course page should be accessible for student",
+      "file": "accessibility-with-dark-theme-new-course-page-should-be-accessible-for-student.png",
+      "sha256": "291197c1c398665675be9ac0b1ac3e861dc58174141a32781da0328a1d0a4712",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-dark-theme-new-course-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with dark theme New course page should be accessible for teacher",
+      "file": "accessibility-with-dark-theme-new-course-page-should-be-accessible-for-teacher.png",
+      "sha256": "541edab5ecd629b947fd7d186823edb82da8784c89485e2b9ffdb74c6b0dfa0e",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-dark-theme-new-extension-request-page-should-be-accessible-for-student": {
+      "name": "Accessibility with dark theme New extension request page should be accessible for student",
+      "file": "accessibility-with-dark-theme-new-extension-request-page-should-be-accessible-for-student.png",
+      "sha256": "e75fa7b1c236e010038a1354b7109a86f61f9482cf367744f450b1f9e57da6e7",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-assignments-page-should-be-accessible-for-student": {
+      "name": "Accessibility with light theme Assignments page should be accessible for student",
+      "file": "accessibility-with-light-theme-assignments-page-should-be-accessible-for-student.png",
+      "sha256": "40f202ea473561826233963fa881daa00049b5c0a39df095d4322a466205a49e",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-assignments-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with light theme Assignments page should be accessible for teacher",
+      "file": "accessibility-with-light-theme-assignments-page-should-be-accessible-for-teacher.png",
+      "sha256": "7a55392d4250854568bf8b390587d68fc0f834969c379bddf216070e7bc3683d",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-course-details-page-should-be-accessible-for-student": {
+      "name": "Accessibility with light theme Course details page should be accessible for student",
+      "file": "accessibility-with-light-theme-course-details-page-should-be-accessible-for-student.png",
+      "sha256": "40f202ea473561826233963fa881daa00049b5c0a39df095d4322a466205a49e",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-course-details-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with light theme Course details page should be accessible for teacher",
+      "file": "accessibility-with-light-theme-course-details-page-should-be-accessible-for-teacher.png",
+      "sha256": "7a55392d4250854568bf8b390587d68fc0f834969c379bddf216070e7bc3683d",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-course-email-settings-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with light theme Course Email settings page should be accessible for teacher",
+      "file": "accessibility-with-light-theme-course-email-settings-page-should-be-accessible-for-teacher.png",
+      "sha256": "389df08608916ea4434350dcfaf1f79cfb55ec7ae75b36a1f7047ac13e7047dc",
+      "width": 1385,
+      "height": 1505
+    },
+    "accessibility-with-light-theme-course-enrollments-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with light theme Course enrollments page should be accessible for teacher",
+      "file": "accessibility-with-light-theme-course-enrollments-page-should-be-accessible-for-teacher.png",
+      "sha256": "894e7029db5714761adfa71465743a7ed65f2bc6e1eddb0422c061adb7d9e377",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-course-settings-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with light theme Course settings page should be accessible for teacher",
+      "file": "accessibility-with-light-theme-course-settings-page-should-be-accessible-for-teacher.png",
+      "sha256": "389df08608916ea4434350dcfaf1f79cfb55ec7ae75b36a1f7047ac13e7047dc",
+      "width": 1385,
+      "height": 1505
+    },
+    "accessibility-with-light-theme-courses-page-should-be-accessible-for-student": {
+      "name": "Accessibility with light theme Courses page should be accessible for student",
+      "file": "accessibility-with-light-theme-courses-page-should-be-accessible-for-student.png",
+      "sha256": "9d15f02be207ac05e7c8cf51f0c3264e549159f10ec230522bff5294b9dde123",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-courses-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with light theme Courses page should be accessible for teacher",
+      "file": "accessibility-with-light-theme-courses-page-should-be-accessible-for-teacher.png",
+      "sha256": "06b972e8fb4cdfdabafd98e3133693844ff1af2f0c1a5a40a1dc89a85486916c",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-edit-extension-request-page-should-be-accessible-for-student": {
+      "name": "Accessibility with light theme Edit extension request page should be accessible for student",
+      "file": "accessibility-with-light-theme-edit-extension-request-page-should-be-accessible-for-student.png",
+      "sha256": "37ba67f0e2c43562029c1fd7744d9a13a8be180806b095dfedd4c7fd876b3315",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-edit-form-settings-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with light theme Edit form settings page should be accessible for teacher",
+      "file": "accessibility-with-light-theme-edit-form-settings-page-should-be-accessible-for-teacher.png",
+      "sha256": "e6e1270108cc16bfe7071d2e173a1d00c2dc611d2348af1022a4c89681a3d78e",
+      "width": 1385,
+      "height": 1935
+    },
+    "accessibility-with-light-theme-extension-request-details-page-should-be-accessible-for-student": {
+      "name": "Accessibility with light theme Extension request details page should be accessible for student",
+      "file": "accessibility-with-light-theme-extension-request-details-page-should-be-accessible-for-student.png",
+      "sha256": "8412f5bd4b54d68b0a267bc9693ab0d96d3d3275f22b16e2780e965549ca108c",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-extension-request-details-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with light theme Extension request details page should be accessible for teacher",
+      "file": "accessibility-with-light-theme-extension-request-details-page-should-be-accessible-for-teacher.png",
+      "sha256": "8fee82a1ea85950af6fc767292c4bb700a1450b171d4dd8abb6d4ba627d3aa3f",
+      "width": 1385,
+      "height": 1411
+    },
+    "accessibility-with-light-theme-extension-requests-page-should-be-accessible-for-student": {
+      "name": "Accessibility with light theme Extension requests page should be accessible for student",
+      "file": "accessibility-with-light-theme-extension-requests-page-should-be-accessible-for-student.png",
+      "sha256": "515aabaa1cf0ced8fc828d019a7cf759ee6a33673ee352bb416d191fa4d36187",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-extension-requests-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with light theme Extension requests page should be accessible for teacher",
+      "file": "accessibility-with-light-theme-extension-requests-page-should-be-accessible-for-teacher.png",
+      "sha256": "7b46ffc909690d1a429beb1691e512b32e080e087cd198d490856643a6de2234",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-home-page-should-be-accessible-for-student": {
+      "name": "Accessibility with light theme Home page should be accessible for student",
+      "file": "accessibility-with-light-theme-home-page-should-be-accessible-for-student.png",
+      "sha256": "9d15f02be207ac05e7c8cf51f0c3264e549159f10ec230522bff5294b9dde123",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-home-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with light theme Home page should be accessible for teacher",
+      "file": "accessibility-with-light-theme-home-page-should-be-accessible-for-teacher.png",
+      "sha256": "06b972e8fb4cdfdabafd98e3133693844ff1af2f0c1a5a40a1dc89a85486916c",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-new-course-page-should-be-accessible-for-student": {
+      "name": "Accessibility with light theme New course page should be accessible for student",
+      "file": "accessibility-with-light-theme-new-course-page-should-be-accessible-for-student.png",
+      "sha256": "e801a4aa645373461ecc66da4ad437a5a20e002ea5bd996b6938d16bb6aee57a",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-new-course-page-should-be-accessible-for-teacher": {
+      "name": "Accessibility with light theme New course page should be accessible for teacher",
+      "file": "accessibility-with-light-theme-new-course-page-should-be-accessible-for-teacher.png",
+      "sha256": "e023124ea07f2d9a69387ead8e234c1eb226c1417376a5a6c9626c78bce3bc7f",
+      "width": 1400,
+      "height": 1400
+    },
+    "accessibility-with-light-theme-new-extension-request-page-should-be-accessible-for-student": {
+      "name": "Accessibility with light theme New extension request page should be accessible for student",
+      "file": "accessibility-with-light-theme-new-extension-request-page-should-be-accessible-for-student.png",
+      "sha256": "27c6b84ecd89f40bd631cb6a85c277c6498937148d0105143a89d5fcdc6f6b00",
+      "width": 1400,
+      "height": 1400
+    },
+    "course-details-settings-unsaved-changes-warning-shows-a-toast-when-a-setting-changes-and-clears-it-on-save": {
+      "name": "Course Details settings unsaved changes warning shows a toast when a setting changes and clears it on save",
+      "file": "course-details-settings-unsaved-changes-warning-shows-a-toast-when-a-setting-changes-and-clears-it-on-save.png",
+      "sha256": "7615619f9ec4241ceada4bea3c5ac534080a62ca1da80dad0b61f2d13eb00b57",
+      "width": 1385,
+      "height": 1579
+    }
+  },
+  "failed": {}
+}
