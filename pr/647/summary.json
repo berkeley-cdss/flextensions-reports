@@ -1,0 +1,350 @@
+{
+  "baseline": {
+    "commit": null,
+    "browser": null
+  },
+  "current": {
+    "commit": "440062b53fc08986d52f661c284095c157fc6f1b",
+    "browser": "chrome 159.0.8154.58"
+  },
+  "counts": {
+    "changed": 0,
+    "new": 41,
+    "removed": 0,
+    "failed": 0,
+    "unchanged": 0
+  },
+  "warnings": [
+    "No baseline snapshots were available, so every snapshot is reported as new."
+  ],
+  "results": [
+    {
+      "key": "accessibility-with-dark-theme-assignments-page-should-be-accessible-for-student",
+      "name": "Accessibility with dark theme Assignments page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-assignments-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with dark theme Assignments page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-course-details-page-should-be-accessible-for-student",
+      "name": "Accessibility with dark theme Course details page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-course-details-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with dark theme Course details page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-course-email-settings-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with dark theme Course Email settings page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-course-enrollments-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with dark theme Course enrollments page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-course-settings-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with dark theme Course settings page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-courses-page-should-be-accessible-for-student",
+      "name": "Accessibility with dark theme Courses page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-courses-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with dark theme Courses page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-edit-extension-request-page-should-be-accessible-for-student",
+      "name": "Accessibility with dark theme Edit extension request page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-edit-form-settings-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with dark theme Edit form settings page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-extension-request-details-page-should-be-accessible-for-student",
+      "name": "Accessibility with dark theme Extension request details page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-extension-request-details-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with dark theme Extension request details page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-extension-requests-page-should-be-accessible-for-student",
+      "name": "Accessibility with dark theme Extension requests page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-extension-requests-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with dark theme Extension requests page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-home-page-should-be-accessible-for-student",
+      "name": "Accessibility with dark theme Home page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-home-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with dark theme Home page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-new-course-page-should-be-accessible-for-student",
+      "name": "Accessibility with dark theme New course page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-new-course-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with dark theme New course page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-dark-theme-new-extension-request-page-should-be-accessible-for-student",
+      "name": "Accessibility with dark theme New extension request page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-assignments-page-should-be-accessible-for-student",
+      "name": "Accessibility with light theme Assignments page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-assignments-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with light theme Assignments page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-course-details-page-should-be-accessible-for-student",
+      "name": "Accessibility with light theme Course details page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-course-details-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with light theme Course details page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-course-email-settings-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with light theme Course Email settings page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-course-enrollments-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with light theme Course enrollments page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-course-settings-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with light theme Course settings page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-courses-page-should-be-accessible-for-student",
+      "name": "Accessibility with light theme Courses page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-courses-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with light theme Courses page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-edit-extension-request-page-should-be-accessible-for-student",
+      "name": "Accessibility with light theme Edit extension request page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-edit-form-settings-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with light theme Edit form settings page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-extension-request-details-page-should-be-accessible-for-student",
+      "name": "Accessibility with light theme Extension request details page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-extension-request-details-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with light theme Extension request details page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-extension-requests-page-should-be-accessible-for-student",
+      "name": "Accessibility with light theme Extension requests page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-extension-requests-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with light theme Extension requests page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-home-page-should-be-accessible-for-student",
+      "name": "Accessibility with light theme Home page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-home-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with light theme Home page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-new-course-page-should-be-accessible-for-student",
+      "name": "Accessibility with light theme New course page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-new-course-page-should-be-accessible-for-teacher",
+      "name": "Accessibility with light theme New course page should be accessible for teacher",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "accessibility-with-light-theme-new-extension-request-page-should-be-accessible-for-student",
+      "name": "Accessibility with light theme New extension request page should be accessible for student",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    },
+    {
+      "key": "course-details-settings-unsaved-changes-warning-shows-a-toast-when-a-setting-changes-and-clears-it-on-save",
+      "name": "Course Details settings unsaved changes warning shows a toast when a setting changes and clears it on save",
+      "status": "new",
+      "detail": null,
+      "pixels": null,
+      "ratio": null
+    }
+  ]
+}
